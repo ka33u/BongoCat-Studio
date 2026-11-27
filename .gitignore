@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Swift / macOS build artifacts
+.build/
+.swiftpm/
+dist/
+
+# Windows build artifacts
+windows/dist/
+windows/bin/
+windows/obj/
+windows/.vs/
+*.user
+*.suo
